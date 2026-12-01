@@ -2,9 +2,13 @@
 
 ### Software Engineering Student | Aspiring Software Developer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Exploring+Software+Development;Interested+in+AI+%26+Technology;Building+Projects+and+Learning](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Engineering+Student;Exploring+Software+Development;Interested+in+AI+%26+Technology;Building+Projects+and+Learning)" alt="Typing SVG" /> \</p>
+\<p align="center">\
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Exploring+Software+Development;Interested+in+AI+%26+Technology;Building+Projects+and+Learning](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Engineering+Student;Exploring+Software+Development;Interested+in+AI+%26+Technology;Building+Projects+and+Learning)" alt="Typing SVG" /> 
+\</p>
 
-\<p align="center">   \<a href="[https://github.com/Mirzaa-dev](https://github.com/Mirzaa-dev)">     \<img src="[https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/mirza-ibtisam/](https://www.linkedin.com/in/mirza-ibtisam/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+\<p align="center">\
+<a href="[https://github.com/Mirzaa-dev](https://github.com/Mirzaa-dev)">     \<img src="[https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/mirza-ibtisam/](https://www.linkedin.com/in/mirza-ibtisam/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> 
+\</a> \</p>
 
 ---
 
@@ -27,16 +31,21 @@ My interests include software engineering, artificial intelligence, web developm
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,cs](https://skillicons.dev/icons?i=c,cpp,python,js,cs)" /> \</p>
+\<p>  
+\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,cs](https://skillicons.dev/icons?i=c,cpp,python,js,cs)" />
+\</p>
 
 ### Web Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,wordpress](https://skillicons.dev/icons?i=html,css,wordpress)" /> \</p>
+\<p> 
+\<img src="[https://skillicons.dev/icons?i=html,css,wordpress](https://skillicons.dev/icons?i=html,css,wordpress)" /> 
+\</p>
 
 ### Tools & Technologies
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,figma](https://skillicons.dev/icons?i=git,github,vscode,mysql,figma)" />
+&#x20; 
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,figma](https://skillicons.dev/icons?i=git,github,vscode,mysql,figma)" />
 \</p>
 
 ## Featured Projects
