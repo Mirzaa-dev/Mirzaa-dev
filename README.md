@@ -2,101 +2,81 @@
 
 ### Software Engineering Student | Aspiring Software Developer
 
-\<p align="center">\
-<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Exploring+Software+Development;Interested+in+AI+%26+Technology;Building+Projects+and+Learning](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Engineering+Student;Exploring+Software+Development;Interested+in+AI+%26+Technology;Building+Projects+and+Learning)" alt="Typing SVG" /> 
-\</p>
-
-\<p align="center">\
-<a href="[https://github.com/Mirzaa-dev](https://github.com/Mirzaa-dev)">     \<img src="[https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/mirza-ibtisam/](https://www.linkedin.com/in/mirza-ibtisam/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> 
-\</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Mirzaa--dev-black?logo=github)](https://github.com/Mirzaa-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mirza-ibtisam/)
 
 ---
 
 ## About Me
 
-I am a Software Engineering student at **Sindh Madressatul Islam University (SMIU), Karachi**, passionate about technology, software development, and solving real-world problems.
+I'm a Software Engineering student at **Sindh Madressatul Islam University (SMIU), Karachi**, passionate about technology, software development, and problem-solving.
 
-I enjoy exploring new technologies, developing practical projects, and collaborating with others to turn ideas into meaningful solutions.
-
-My interests include software engineering, artificial intelligence, web development, and software quality assurance.
+I enjoy learning new technologies, building practical projects, and turning ideas into real-world solutions.
 
 - 🎓 Software Engineering Student at SMIU
-- 💻 Interested in Software Development and Problem Solving
+- 💻 Interested in Software Development
 - 🤖 Exploring Artificial Intelligence and Machine Learning
 - 🌐 Learning Frontend Development and UI/UX Design
 - 🧪 Interested in Software Testing and Quality Assurance
-- 🤝 Open to collaboration, learning, and new opportunities
+- 🤝 Open to collaboration and learning opportunities
 
 ## Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-\<p>  
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,cs](https://skillicons.dev/icons?i=c,cpp,python,js,cs)" />
-\</p>
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 
-### Web Development
+**Web Development**
 
-\<p> 
-\<img src="[https://skillicons.dev/icons?i=html,css,wordpress](https://skillicons.dev/icons?i=html,css,wordpress)" /> 
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-### Tools & Technologies
+**Tools & Technologies**
 
-\<p>
-&#x20; 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,figma](https://skillicons.dev/icons?i=git,github,vscode,mysql,figma)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ## Featured Projects
 
-### 01. PriceHunt PK
+### 1. PriceHunt PK
+A smart product price comparison platform that helps users discover products and compare prices from different sources.
 
-A smart product price comparison platform designed to help users discover products and compare prices across different sources.
+### 2. AI Routes Planner
+A city navigation project focused on finding efficient routes using graph-based data structures and pathfinding algorithms.
 
-### 02. AI Routes Planner
-
-A city navigation project focused on finding efficient routes using graph-based data structures and route optimization algorithms.
-
-### 03. Smart Emergency SOS
-
+### 3. Smart Emergency SOS
 An emergency assistance platform concept featuring location sharing, emergency alerts, and AI-powered safety features.
 
 ## Areas of Interest
 
 - Artificial Intelligence & Machine Learning
-- Data Structures and Algorithms
+- Data Structures & Algorithms
 - Software Engineering
 - Web Development
 - Software Quality Assurance
 - UI/UX Design
 
-## GitHub Analytics
+## GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Mirzaa-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Mirzaa-dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mirzaa-dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Mirzaa-dev\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mirzaa-dev&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Mirzaa-dev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Mirzaa-dev\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mirzaa-dev&layout=compact&theme=tokyonight&hide_border=true)
 
 ## Let's Connect
 
-I'm always interested in connecting with developers, learning from others, and collaborating on innovative projects.
+I'm always interested in connecting with developers, sharing ideas, and collaborating on interesting projects.
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/mirza-ibtisam/](https://www.linkedin.com/in/mirza-ibtisam/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Muhammad_Ibtisam-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Muhammad_Ibtisam-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Mirzaa-dev](https://github.com/Mirzaa-dev)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Mirzaa--dev-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+- **GitHub:** https://github.com/Mirzaa-dev
+- **LinkedIn:** https://www.linkedin.com/in/mirza-ibtisam/
 
 ---
 
-\<p align="center">   \<i>"Turning curiosity into skills and ideas into solutions."\</i> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Mirzaa-dev&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=Mirzaa-dev\&style=flat-square\&color=blue)" alt="Profile views" /> \</p>
+*Turning curiosity into skills and ideas into solutions.*
